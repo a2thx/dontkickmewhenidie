@@ -1,0 +1,11 @@
+main: a2thx.dontkickmewhenidie
+version: 1
+name: dontkickmewhenidie
+author: a2thx
+description: made by &5a2thx
+api-version: 1.13
+commands:
+  disableChat:
+    description: Disable chat and leave messages
+    permission: disablechat.use
+    usage: /<command>
